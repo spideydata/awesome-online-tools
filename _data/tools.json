@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "SpideyData LLMs.txt Generator",
+    "url": "https://kieapi.com/tools/llms-txt-generator",
+    "description": "Build an llms.txt file from your site name, summary and grouped links, preview the Markdown, validate its structure, then copy or download it.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
