@@ -373,6 +373,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [llms.txt Generator](https://llms-txt-generator-three-gamma.vercel.app/) — Free llms.txt generator and checker: add your pages, generate a valid llms.txt file, validate its format, then copy or download it. _Free_
 - [Growl AI Visibility Checker](https://growl-ai.com/ai-visibility) — Free AI visibility checker showing whether Google's AI names your business, with its actual answer and cited pages. No signup. _Free_
 - [Shuffle Social Media Audit](https://www.textshuffle.com/social-media-audit) — Check a website’s homepage for social profile links and Open Graph tags that control how shared links appear. _Free_
+- [SpideyData KGR Calculator](https://kieapi.com/tools/kgr-calculator) — Calculate the Keyword Golden Ratio from Google allintitle results and monthly search volume, looking up a keyword by market or entering your own metrics. _Free_
 
 ### Social Media Tools
 
