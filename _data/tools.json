@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "SpideyData CSV to JSON Converter",
+    "url": "https://kieapi.com/tools/csv-to-json",
+    "description": "Convert CSV or TSV files into a JSON array of objects in your browser, keeping leading zeros, long order IDs and empty fields as text.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]

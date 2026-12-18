@@ -138,6 +138,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [AuditSeal WCAG 2.2 Contrast Fixer & EU EAA / BFSG Quick Checker](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/) — Free 100% browser-local WCAG 2.2 contrast fixer with closest same-hue hex suggestions, HTML accessibility snippet pre-checker, and EU EAA/BFSG clause lookup. _Freemium_
 - [DataHub JSON Formatter](https://datahub.ac.cn/tools/json-formatter/) — Format, minify and preview JSON in your browser while preserving large integer IDs that other formatters silently round. _Free_
 - [Morse Code Translator](https://morse-code-translator.org/) — Translate text to Morse code and decode Morse back to English, with ITU timing, audio playback and a downloadable WAV file, all in the browser. _Free_
+- [SpideyData CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) — Convert CSV or TSV files into a JSON array of objects in your browser, keeping leading zeros, long order IDs and empty fields as text. _Free_
 
 ### Calculator Tools
 
